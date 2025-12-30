@@ -2,7 +2,7 @@
 """
 ========================================================================
 【项目名称】：AI 驱动的每日结构化新闻摘要生成系统
-【开发者】：彭修文 (Sun Yat-Sun University / Geophysics Major)
+【开发者】：彭修文 (Sun Yat-Sen University / Geophysics Major)
 【联系方式】：2663546035@qq.com
 【核心目标】：实现新闻的智能聚合、AI摘要提炼，并输出为移动端友好的长图格式。
 【核心技术栈】：Ollama (本地AI模型), feedparser (内容聚合), WeasyPrint/PyMuPDF (长图渲染)。
